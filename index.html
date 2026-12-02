@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>软件官网导航 · Software Atlas</title>
+  <meta name="description" content="按类型整理的软件官方网址导航。每一条链接都经过真实 HTTP 请求验证，只收录此刻可访问的官方站点。">
+  <meta name="theme-color" content="#04070f">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23060b16'/%3E%3Cpath d='M16 5 27 16 16 27 5 16Z' fill='none' stroke='%2360a5fa' stroke-width='1.6'/%3E%3Cpath d='M16 11 21 16 16 21 11 16Z' fill='%2322d3ee'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body id="top">
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9" cy="9" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><circle cx="12" cy="7.5" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></symbol>
+  </svg>
+
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <a class="skip-link" href="#catalog">跳到软件列表</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Software Atlas 首页">
+      <span class="brand-mark">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#60a5fa"/>
+              <stop offset="1" stop-color="#22d3ee"/>
+            </linearGradient>
+          </defs>
+          <path d="M16 3 29 16 16 29 3 16Z" fill="none" stroke="url(#brandGrad)" stroke-width="1.3"/>
+          <path d="M16 10 22 16 16 22 10 16Z" fill="url(#brandGrad)" opacity=".9"/>
+        </svg>
+      </span>
+      <span class="brand-text">SOFTWARE <b>ATLAS</b></span>
+    </a>
+
+    <div class="search" role="search">
+      <svg class="search-icon icon" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="search" type="search" placeholder="搜索软件、网址或分类…" aria-label="搜索软件、网址或分类" autocomplete="off" spellcheck="false">
+      <button class="search-clear" id="clearSearch" type="button" aria-label="清空搜索" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <kbd>/</kbd>
+    </div>
+
+    <div class="top-actions">
+      <button class="btn btn-ghost" id="randomBtn" type="button" title="随机发现一个软件">
+        <svg class="icon" aria-hidden="true"><use href="#i-dice"/></svg>
+        <span>随机一个</span>
+      </button>
+      <button class="btn btn-ghost about-btn" id="aboutBtn" type="button" title="查看链接验证说明">
+        <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+        <span>验证说明</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> OFFICIAL SOFTWARE DIRECTORY</div>
+        <h1>软件官网<br><span class="grad">一站直达</span></h1>
+        <p class="lede">从浏览器到数据库，从设计工具到 AI 平台。每一条链接都经过真实请求验证，只留下此刻可访问的官方站点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">
+            浏览全部软件
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+          <button class="btn btn-line" id="aboutBtn2" type="button">它们如何被验证？</button>
+        </div>
+        <div class="hero-meta">
+          <span class="status-dot"></span>
+          <span>全部链接实测于 <time id="heroDate">--</time></span>
+        </div>
+      </div>
+
+      <aside class="stats-panel" aria-label="验证统计">
+        <div class="panel-top">
+          <span>VERIFICATION REPORT</span>
+          <span class="panel-live"><i></i>LIVE</span>
+        </div>
+        <div class="stats-grid">
+          <div class="stat">
+            <strong data-stat="verified">0</strong>
+            <span>已验证官网</span>
+          </div>
+          <div class="stat">
+            <strong data-stat="categories">0</strong>
+            <span>软件分类</span>
+          </div>
+          <div class="stat">
+            <strong data-stat="checked">0</strong>
+            <span>候选检测</span>
+          </div>
+          <div class="stat">
+            <strong data-stat="rate">0%</strong>
+            <span>实测通过率</span>
+          </div>
+        </div>
+        <div class="panel-foot">
+          <span>HTTP 200–399</span>
+          <span>·</span>
+          <span>BROWSER RECHECK</span>
+          <span>·</span>
+          <span>REAL REQUEST</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <aside class="sidebar" aria-label="软件分类索引">
+        <div class="side-title">
+          <span>分类索引</span>
+          <span class="side-total" id="catTotal">0</span>
+        </div>
+        <nav class="nav" id="categoryNav"></nav>
+        <div class="side-note">
+          <span class="status-dot"></span>
+          <p>仅展示验证通过的链接</p>
+        </div>
+      </aside>
+
+      <div class="content">
+        <div class="resultbar">
+          <div class="result-main">
+            <span id="resultTitle">全部软件</span>
+            <span class="result-count" id="resultCount">0</span>
+          </div>
+          <div class="result-meta">
+            <span class="status-dot"></span>
+            <span id="resultDate">最后验证 --</span>
+          </div>
+        </div>
+
+        <div id="sections"></div>
+
+        <div class="empty" id="empty" hidden>
+          <div class="empty-mark">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          </div>
+          <h3>没有找到匹配的软件</h3>
+          <p>试试更短的关键词，或按分类浏览。</p>
+          <button class="btn btn-line" id="resetSearch" type="button">清空搜索</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">SOFTWARE <b>ATLAS</b></span>
+        <p>用真实请求筛选每一条链接。</p>
+      </div>
+      <div class="footer-stats">
+        <span>候选 <b id="footChecked">0</b></span>
+        <span>通过 <b id="footVerified">0</b></span>
+        <span>剔除 <b id="footFailed">0</b></span>
+        <span>更新 <b id="footDate">--</b></span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>本站仅收录软件官方站点，不提供安装包与镜像下载。请认准域名，谨防仿冒站点。</p>
+      <p>数据重新生成：<code>python verify.py</code></p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">
+    <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog class="dialog" id="aboutDialog" aria-labelledby="aboutTitle">
+    <div class="dialog-head">
+      <div>
+        <span class="eyebrow small"><span class="pulse"></span> VERIFICATION METHOD</span>
+        <h2 id="aboutTitle">这些链接是如何被验证的？</h2>
+      </div>
+      <button class="icon-btn" id="closeDialog" type="button" aria-label="关闭">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </div>
+    <div class="dialog-body">
+      <p>这不是一份手工收藏夹，而是一条可复现的链接质检流水线。页面加载的数据，由 <code>verify.py</code> 在本地生成。</p>
+      <ol class="steps">
+        <li><span>01</span><div><b>真实请求</b><p>对每个候选官网发起 HTTPS GET 请求，使用浏览器 TLS 指纹，并跟随最多 10 次跳转。</p></div></li>
+        <li><span>02</span><div><b>浏览器复核</b><p>对返回 403/401 或被脚本超时拦截的站点，再用 Microsoft Edge 无头浏览器渲染一次；能呈现真实页面才放行。</p></div></li>
+        <li><span>03</span><div><b>内容判定</b><p>HTTP 直达要求最终响应为 200–399 且返回有效内容；浏览器复核要求页面标题、正文与渲染结果均正常。</p></div></li>
+        <li><span>04</span><div><b>自动剔除</b><p>超时、404/451、证书错误、空响应、验证码/拦截页等一律不进入列表，原始记录保留在验证报告中。</p></div></li>
+      </ol>
+      <div class="dialog-stats">
+        <div><b id="dlgChecked">0</b><span>候选</span></div>
+        <div><b id="dlgVerified">0</b><span>通过</span></div>
+        <div><b id="dlgFailed">0</b><span>剔除</span></div>
+        <div><b id="dlgRate">0%</b><span>通过率</span></div>
+      </div>
+      <p class="dialog-note">验证结果受当前网络环境影响，链接可用性也会随时间变化。若发现失效链接，可重新运行 <code>python verify.py --fresh</code> 生成最新数据。</p>
+    </div>
+  </dialog>
+
+  <script src="data/software.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
